@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct ToDoApp: App {
+struct CommitPractice4App: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
